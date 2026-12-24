@@ -149,8 +149,13 @@ A raw JWT token is also supported.
 **GitHub Repository:** [Add repository URL]
 
 ## Technical Interview
+## Interview Videos
 
-**Video Link:** [Add public Google Drive or YouTube Unlisted URL]
+### Question 1: JWT Authentication Flow
+[Watch Video 1](https://drive.google.com/file/d/1hFBxYAjzGjO9lOI2TIXKX0GYb6jw6NcW/view?usp=sharing)
+
+### Question 2: Role-Based Access Control (RBAC)
+[Watch Video 2](https://drive.google.com/file/d/1iMDWlZBtG1YBuWV7dh3e8vr2WWZy7uHp/view?usp=sharing)
 
 ## Author
 
