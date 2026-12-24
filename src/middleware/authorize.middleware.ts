@@ -1,0 +1,29 @@
+
+import type { Request, Response, NextFunction } from "express";
+import AppError from "../utils/appError";
+import type { Roles } from "../types";
+
+const authorize = (...allowedRoles: Roles[]) => {
+    return (
+        req: Request,
+        res: Response,
+        next: NextFunction
+    ) => {
+
+        if (!req.user) {
+            return next(
+                new AppError(401, "You are not authorized")
+            );
+        }
+
+        if (!allowedRoles.includes(req.user.role)) {
+            return next(
+                new AppError(403, "You do not have permission")
+            );
+        }
+
+        next();
+    };
+};
+
+export default authorize;
