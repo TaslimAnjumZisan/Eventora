@@ -1,10 +1,10 @@
 
-import { pool } from "../../config/db";
-import AppError from "../../utils/appError";
+import { pool } from "../../config/db.js";
+import AppError from "../../utils/appError.js";
 import type {
     TCreateEvent,
     TUpdateEvent
-} from "./interfaces/event.interface";
+} from "./interfaces/event.interface.js";
 
 const createEventIntoDB = async (
     payload: TCreateEvent,

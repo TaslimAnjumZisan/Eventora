@@ -1,4 +1,4 @@
-import type { Roles } from "../index";
+import type { Roles } from "../index.js";
 
 export {};
 

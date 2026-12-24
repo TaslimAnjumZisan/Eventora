@@ -5,10 +5,10 @@ import type {
     NextFunction
 } from "express";
 
-import { bookingService } from "./booking.service";
-import sendResponse from "../../utils/sendResponse";
-import AppError from "../../utils/appError";
-import type { TCreateBooking } from "./interfaces/booking.interface";
+import { bookingService } from "./booking.service.js";
+import sendResponse from "../../utils/sendResponse.js";
+import AppError from "../../utils/appError.js";
+import type { TCreateBooking } from "./interfaces/booking.interface.js";
 
 const getBookingId = (
     id: string | string[] | undefined

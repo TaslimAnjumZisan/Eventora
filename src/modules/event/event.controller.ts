@@ -5,14 +5,14 @@ import type {
     NextFunction
 } from "express";
 
-import { eventService } from "./event.service";
-import sendResponse from "../../utils/sendResponse";
-import AppError from "../../utils/appError";
+import { eventService } from "./event.service.js";
+import sendResponse from "../../utils/sendResponse.js";
+import AppError from "../../utils/appError.js";
 
 import type {
     TCreateEvent,
     TUpdateEvent
-} from "./interfaces/event.interface";
+} from "./interfaces/event.interface.js";
 
 const getEventId = (
     id: string | string[] | undefined

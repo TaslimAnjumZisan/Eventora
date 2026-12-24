@@ -1,6 +1,6 @@
 import type { VercelRequest, VercelResponse } from "@vercel/node";
-import app from "../src/app";
-import { initDb } from "../src/db";
+import app from "../src/app.js";
+import { initDb } from "../src/db/index.js";
 
 let dbInitPromise: Promise<void> | undefined;
 

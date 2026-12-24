@@ -1,8 +1,8 @@
 import type { Request, Response, NextFunction } from "express";
 import jwt from "jsonwebtoken";
-import config from "../config/env";
-import AppError from "../utils/appError";
-import { USER_ROLE, type Roles } from "../types";
+import config from "../config/env.js";
+import AppError from "../utils/appError.js";
+import { USER_ROLE, type Roles } from "../types/index.js";
 
 const isValidRole = (role: unknown): role is Roles => {
     return Object.values(USER_ROLE).some((value) => value === role);

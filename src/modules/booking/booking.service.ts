@@ -1,7 +1,7 @@
 
-import { pool } from "../../config/db";
-import AppError from "../../utils/appError";
-import type { TCreateBooking } from "./interfaces/booking.interface";
+import { pool } from "../../config/db.js";
+import AppError from "../../utils/appError.js";
+import type { TCreateBooking } from "./interfaces/booking.interface.js";
 
 const createBookingIntoDB = async (
     payload: TCreateBooking,

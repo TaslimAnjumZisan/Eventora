@@ -1,11 +1,11 @@
 
-import { pool } from "../../config/db";
-import AppError from "../../utils/appError";
+import { pool } from "../../config/db.js";
+import AppError from "../../utils/appError.js";
 import bcrypt from "bcrypt";
-import type { TCreateUser } from "./interfaces/user.interface";
-import type { TLoginUser } from "./interfaces/user.interface";
+import type { TCreateUser } from "./interfaces/user.interface.js";
+import type { TLoginUser } from "./interfaces/user.interface.js";
 import jwt, { type SignOptions } from "jsonwebtoken";
-import config from "../../config/env";
+import config from "../../config/env.js";
 
 const createUserIntoDB = async (payload: TCreateUser) => {
     const { name, email, password, role = "attendee" } = payload;

@@ -1,4 +1,4 @@
-import type { Roles } from "../../../types";
+import type { Roles } from "../../../types/index.js";
 
 export type TUser = {
     id: number;
