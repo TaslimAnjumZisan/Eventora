@@ -148,7 +148,6 @@ A raw JWT token is also supported.
 
 **GitHub Repository:** [Add repository URL]
 
-## Technical Interview
 ## Interview Videos
 
 ### Question 1: JWT Authentication Flow
