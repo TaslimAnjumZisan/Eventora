@@ -11,6 +11,7 @@ A RESTful event management and ticket booking API built with Node.js, Express, T
 - Ticket booking and cancellation
 - Seat availability management
 - Input validation and centralized error handling
+- Automatic database table and index initialization
 
 ## Technologies
 
@@ -19,24 +20,35 @@ Node.js · Express.js · TypeScript · PostgreSQL · Neon · pg · JWT · bcrypt
 ## Project Structure
 
 ```text
-src/
-├── config/
-├── db/
-├── middleware/
-├── modules/
-│   ├── auth/
-│   ├── event/
-│   └── booking/
-├── types/
-├── utils/
-├── app.ts
-└── server.ts
+Eventora/
+├── api/
+│   └── index.ts
+├── src/
+│   ├── config/
+│   ├── db/
+│   ├── middleware/
+│   ├── modules/
+│   │   ├── auth/
+│   │   ├── event/
+│   │   └── booking/
+│   ├── types/
+│   ├── utils/
+│   ├── app.ts
+│   └── server.ts
+├── .env.example
+├── .gitignore
+├── package.json
+├── tsconfig.json
+├── vercel.json
+└── README.md
 ```
 
 ## Installation
 
+Clone the repository:
+
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/TaslimAnjumZisan/Eventora.git
 cd Eventora
 npm install
 ```
@@ -60,7 +72,17 @@ Database tables and indexes are initialized automatically when the server starts
 
 ## API Documentation
 
-**Base URL:** `http://localhost:3000/api/v1`
+**Local API Base URL:**
+
+```text
+http://localhost:3000/api/v1
+```
+
+**Production API Base URL:**
+
+```text
+https://eventora-zisan3.vercel.app/api/v1
+```
 
 ### Authentication
 
@@ -70,6 +92,7 @@ Database tables and indexes are initialized automatically when the server starts
 | POST | `/auth/login` | Public |
 
 **Signup body:**
+
 ```json
 {
   "name": "John Doe",
@@ -80,6 +103,7 @@ Database tables and indexes are initialized automatically when the server starts
 ```
 
 **Login body:**
+
 ```json
 {
   "email": "john@example.com",
@@ -98,6 +122,7 @@ Database tables and indexes are initialized automatically when the server starts
 | DELETE | `/events/:id` | Event Owner |
 
 **Create event body:**
+
 ```json
 {
   "title": "Tech Conference 2027",
@@ -110,7 +135,11 @@ Database tables and indexes are initialized automatically when the server starts
 }
 ```
 
-**Search:** `GET /events?search=technology`
+**Search events:**
+
+```text
+GET /events?search=technology
+```
 
 ### Bookings
 
@@ -121,6 +150,7 @@ Database tables and indexes are initialized automatically when the server starts
 | PATCH | `/bookings/:id/cancel` | Booking Owner |
 
 **Create booking body:**
+
 ```json
 {
   "event_id": 1,
@@ -144,16 +174,23 @@ A raw JWT token is also supported.
 
 ## Deployment
 
-**Live API:** [Add deployment URL]
+**Live API:**  
+https://eventora-zisan3.vercel.app/
 
-**GitHub Repository:** [Add repository URL]
+**Production API Base URL:**  
+https://eventora-zisan3.vercel.app/api/v1
+
+**GitHub Repository:**  
+https://github.com/TaslimAnjumZisan/Eventora
 
 ## Interview Videos
 
 ### Question 1: JWT Authentication Flow
+
 [Watch Video 1](https://drive.google.com/file/d/1hFBxYAjzGjO9lOI2TIXKX0GYb6jw6NcW/view?usp=sharing)
 
 ### Question 2: Role-Based Access Control (RBAC)
+
 [Watch Video 2](https://drive.google.com/file/d/1iMDWlZBtG1YBuWV7dh3e8vr2WWZy7uHp/view?usp=sharing)
 
 ## Author
